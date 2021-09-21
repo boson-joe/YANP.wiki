@@ -44,7 +44,7 @@ There is a number of things YANP provides functionality for. For ease of reading
     A link to the newly created file is inserted into the text.<br>
 
     **Customization**: <br>
-    [Path of file's directory](), [file`s contents]().<br>
+    [Path of file's directory](), [file`s contents](), [Full or short home directory]().<br>
 
     **What to remap**: <br>
     `<Plug>YanpRegularFile`<br>
@@ -66,7 +66,7 @@ There is a number of things YANP provides functionality for. For ease of reading
     A link to the newly created file is inserted into the text.<br>
 
     **Customization**: <br>
-    [Path of sub-directory's directory](), [file`s contents](), [index file name]().<br>
+    [Path of sub-directory's directory](), [file`s contents](), [index file name](), [Full or short home directory]().<br>
 
     **What to remap**: <br>
     `<Plug>YanpIndexFile`<br>
@@ -87,7 +87,7 @@ There is a number of things YANP provides functionality for. For ease of reading
     No image file is created.<br>
 
     **Customization**: <br>
-    [Path of sub-directory for images]().<br>
+    [Path of sub-directory for images](), [Full or short home directory]().<br>
 
     **What to remap**: <br>
     `<Plug>YanpImage`<br>
@@ -95,6 +95,30 @@ There is a number of things YANP provides functionality for. For ease of reading
     **Default remaps**: <br>
     `:nmap <leader>yi <Plug>YanpImage`
     `:vmap <leader>yi <Plug>YanpImage`
+
+
+    * Selected files.<br>
+
+    **What it does**: <br>
+    Shows a directory browser to choose a file from, and asks syntax plugin to insert a link to this file into the text.<br>
+
+    **Defaults**: <br>
+    The directory browser is opened (implemented on the basis of popup menus).<br>
+    If the user chooses a file, a path to this file is inserted, if the user closes the menu, nothing happens.<br>
+    No file is created.<br>
+
+    **Customization**: <br>
+    [Full or short home directory]().<br>
+
+    **What to remap**: <br>
+    `<Plug>YanpSelectedPath`<br>
+
+    **Default remaps**: <br>
+    `:nmap <leader>ys <Plug>YanpSelectedPath`
+    `:vmap <leader>ys <Plug>YanpSelectedPath`
+
+    **NOTA BENE**: <br>
+    This feature will fail silently (nothing will happen) if your Vim doesn't support popup menus. You can check it by typing `:echo &popup` in command line - it will display `1` if popups are supported.
 
 -----
 

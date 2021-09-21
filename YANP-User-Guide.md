@@ -118,7 +118,7 @@ There is a number of things YANP provides functionality for. For ease of reading
     `:vmap <leader>ys <Plug>YanpSelectedPath`
 
     **NOTA BENE**: <br>
-    This feature will fail silently (nothing will happen) if your Vim doesn't support popup menus. You can check it by typing `:echo &popup` in command line - it will display `1` if popups are supported.
+    This feature will fail silently (nothing will happen) if your Vim doesn't support popup menus. You can check it by typing `echo has('popupwin')` in command line - it will display `1` if popups are supported.
 
 -----
 

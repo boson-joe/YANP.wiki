@@ -1,4 +1,5 @@
-[Back to User Guide](https://github.com/boson-joe/YANP/wiki/YANP-User-Guide)
+-----
+[Back to User Guide](https://github.com/boson-joe/YANP/wiki/YANP-User-Guide#actions)
 
 -----
 
@@ -25,6 +26,6 @@
      ![regular file gif]()
 
 -----
-[Back to User Guide](https://github.com/boson-joe/YANP/wiki/YANP-User-Guide)
+[Back to User Guide](https://github.com/boson-joe/YANP/wiki/YANP-User-Guide#actions)
 
 -----

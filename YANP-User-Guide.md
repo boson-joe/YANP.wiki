@@ -38,7 +38,7 @@ There is a number of things YANP provides functionality for. For ease of reading
 
     * [Image files](https://github.com/boson-joe/YANP/wiki/YANP-Actions-Image-File).<br>
 
-    * [Selected files](https://github.com/boson-joe/YANP/wiki/Editing-YANP-Actions-Selected-File).<br>
+    * [Selected files](https://github.com/boson-joe/YANP/wiki/YANP-Actions-Selected-File).<br>
 
 
 -----

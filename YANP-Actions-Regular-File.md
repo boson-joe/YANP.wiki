@@ -1,0 +1,30 @@
+[Back to User Guide](https://github.com/boson-joe/YANP/wiki/YANP-User-Guide)
+
+-----
+
++   **What it does**: <br>
+    Creates a regular file and asks syntax plugin to insert a link to it into the text.<br>
+
++   **Defaults**: <br>
+    The `file is created` in a directory of currently opened file.<br>
+    The `file's name` is a text selected by the user. <br>
+    The file is created with the following `contents`: file name, link to index file of the file's directory, link to date of creation. <br>
+    A link to the newly created file is inserted into the text.<br>
+
++   **Customization**: <br>
+    [Path of file's directory](), [file`s contents](), [Full or short home directory]().<br>
+
++   **What to remap**: <br>
+    `<Plug>YanpRegularFile`<br>
+
++   **Default remaps**: <br>
+    `:nmap <leader>yr <Plug>YanpRegularFile`
+    `:vmap <leader>yr <Plug>YanpRegularFile`
+
++    **Usage Example**: <br>
+     ![regular file gif]()
+
+-----
+[Back to User Guide](https://github.com/boson-joe/YANP/wiki/YANP-User-Guide)
+
+-----

@@ -11,7 +11,6 @@ This is a user guide to the [**YANP**](https://github.com/boson-joe/YANP) Vim pl
 Table of contents
 + [At the very beginning]()
 + [Actions]()
-+ [Remaps]()
 
 -----
 

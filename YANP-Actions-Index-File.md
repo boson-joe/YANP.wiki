@@ -13,7 +13,7 @@
     A link to the newly created file is inserted into the text.<br>
 
 +   **Customization**: <br>
-    [Path of sub-directory's directory](), [file`s contents](), [index file name](), [Full or short home directory]().<br>
+    [Path of sub-directory's directory](), [file`s contents](), [index file name](), [index file extension](), [full or short home directory]().<br>
 
 +   **What to remap**: <br>
     `<Plug>YanpIndexFile`<br>

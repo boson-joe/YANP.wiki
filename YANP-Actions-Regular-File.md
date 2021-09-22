@@ -13,7 +13,7 @@
     A link to the newly created file is inserted into the text.<br>
 
 +   **Customization**: <br>
-    [Path of file's directory](), [file`s contents](), [Full or short home directory]().<br>
+    [Path of file's directory](), [file`s contents](), [full or short home directory]().<br>
 
 +   **What to remap**: <br>
     `<Plug>YanpRegularFile`<br>

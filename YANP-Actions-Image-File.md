@@ -12,7 +12,7 @@
     No image file is created.<br>
 
 +   **Customization**: <br>
-    [Path of sub-directory for images](), [Full or short home directory]().<br>
+    [Path of sub-directory for images](), [full or short home directory]().<br>
 
 +   **What to remap**: <br>
     `<Plug>YanpImage`<br>

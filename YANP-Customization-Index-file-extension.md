@@ -9,7 +9,7 @@
 *   **How to customize**<br>
     Define `g:YANP_extention` variable in your `vimrc` with extension as a sting.<br>
 
-*   **How to customize**<br>
+*   **Customization example**<br>
 >   let g:YANP_extention = '.extension'
 
 *   **Default**<br>

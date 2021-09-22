@@ -9,7 +9,7 @@
 *   **How to customize**<br>
     Define `g:YANP_index_page` variable in your `vimrc` with a name as a sting.<br>
 
-*   **How to customize**<br>
+*   **Customization example**<br>
 >   let g:YANP_index_page = 'name'
 
 *   **Default**<br>

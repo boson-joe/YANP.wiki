@@ -32,9 +32,10 @@ YANP can be customized by the end user in a various manner. Below is the list of
 [Fast notes name format](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Fast-notes-name-format);<br>
 [How path in links will look like](https://github.com/boson-joe/YANP/wiki/YANP-Customization-path-absolute-or-not);<br>
 [Way to edit fast note](https://github.com/boson-joe/YANP/wiki/YANP-Customization-How-to-open-a-fast-note);<br>
+[Way to edit other files](https://github.com/boson-joe/YANP/wiki/YANP-Customization-How-to-open-a-other-files);<br>
 [Directory path for a regular file](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Directory-path-for-a-regular-file);<br>
 [Directory path for an image](https://github.com/boson-joe/YANP/wiki/Directory-path-for-an-image);<br>
-[Directory path for an different files](https://github.com/boson-joe/YANP/wiki/Editing-YANP-Customization-Default-contents-for-different-files)<br>;
+[Directory path for an different files](https://github.com/boson-joe/YANP/wiki/Editing-YANP-Customization-Default-contents-for-different-files).<br>
 
 
 

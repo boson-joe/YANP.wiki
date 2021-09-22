@@ -22,7 +22,7 @@
 Refer to `:h function()` for reference.
 
 *   **Default**<br>
-    `File is deemed to be in a directory of a current file`<br>
+    `Directory of a current file`<br>
 
 -----
 [Back to Customization Guide](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Guide#customizing-yanp-behavior)

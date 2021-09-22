@@ -21,7 +21,7 @@
     `:vmap <leader>yf <Plug>YanpFastNote`
 
 +   **NOTA BENE**: <br>
-    This feature will fail silently (means nothing will happen) if your Vim doesn't support quickfix. You can check it by typing `echo has('quickfix')` in command line - it will display `1` if quickfix is supported.
+    This feature will fail silently (means nothing will happen) if your Vim doesn't support quickfix. You can check it by typing `echo has('quickfix')` in command line - it will display `1` if quickfix is supported. See [how to customize]() this behavior.
 
 +    **Usage Example**: <br>
      ![Fast note gif]()

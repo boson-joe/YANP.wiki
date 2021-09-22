@@ -23,7 +23,7 @@ YANP does everything for note taking but inserting links to created or selected 
 Customizing YANP behavior
 -------------------------
 
-YANP can be customized by the end user in a various manner. Below is the list of things to customize with instructions on how to do it:
+YANP can be customized by the end user in a various manner. Below is the list of things to customize, with advises on how to do it:
 
 * Files and directories names:<br>
 [Index file extension](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Index-file-extension);<br>

@@ -29,7 +29,7 @@ Perfect!
 Actions
 -------
 
-There is a number of things YANP provides functionality for. For ease of reading they are divided into the following categories:
+There is a number of things YANP provides functionality for. For ease of reading they are divided into the following categories, all of the encompass information about default behavior, stuff to customize in each action, remaps and usage examples:
 
 1) Links insertion and files creation:
 * [Regular files](https://github.com/boson-joe/YANP/wiki/YANP-Actions-Regular-File);<br>

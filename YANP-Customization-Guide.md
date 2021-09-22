@@ -25,20 +25,20 @@ Customizing YANP behavior
 
 YANP can be customized by the end user in a various manner. Below is the list of things to customize with instructions on how to do it:
 
-* Files and directories names:
+* Files and directories names:<br>
 [Index file extension](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Index-file-extension);<br>
 [Index file root name](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Index-file-root-name);<br>
 [Root directory](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Root-directory);<br>
 [Fast notes directory name](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Fast-notes-directory-name);<br>
 [Fast notes name format](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Fast-notes-name-format);<br>
 
-* Files and directories paths determination:
+* Files and directories paths determination:<br>
 [How path in links will look like](https://github.com/boson-joe/YANP/wiki/YANP-Customization-path-absolute-or-not);<br>
 [Directory path for a regular file](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Directory-path-for-a-regular-file);<br>
 [Directory path for an image](https://github.com/boson-joe/YANP/wiki/Directory-path-for-an-image);<br>
 [Directory path for an index file](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Directory-path-for-an-index-file);<br>
 
-* Opening and editing different files:
+* Opening and editing different files:<br>
 [Way to edit fast note](https://github.com/boson-joe/YANP/wiki/YANP-Customization-How-to-open-a-fast-note);<br>
 [Way to edit other files](https://github.com/boson-joe/YANP/wiki/YANP-Customization-How-to-open-a-other-files);<br>
 [Default contents for different files](https://github.com/boson-joe/YANP/wiki/Editing-YANP-Customization-Default-contents-for-different-files).<br>

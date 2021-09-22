@@ -21,7 +21,7 @@ At the very beginning
 There are a few things that you need to do to after you [installed]() the plugin and before you started using it:
 * install a plugin responsible for syntax formatting and allow YANP integration if such a plugin requires that ([here is]() a list of plugins that are known to work with YANP);
 * (optional) [customize](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Guide) YANP to your liking;
-* [update]() YANP.
+* [update](https://github.com/boson-joe/YANP/wiki/YANP-Actions-update-notes-structure) YANP.
 
 Perfect!
 
@@ -36,6 +36,17 @@ There is a number of things YANP provides functionality for. For ease of reading
 * [Index files](https://github.com/boson-joe/YANP/wiki/YANP-Actions-Index-File);<br>
 * [Image files](https://github.com/boson-joe/YANP/wiki/YANP-Actions-Image-File);<br>
 * [Selected files](https://github.com/boson-joe/YANP/wiki/YANP-Actions-Selected-File).<br>
+
+2) Fast notes:
+* [Open today's fast note](https://github.com/boson-joe/YANP/wiki/YANP-Actions-Open-Today's-fast-note).<br>
+
+3) Fast access to files:
+* [Open main index file](https://github.com/boson-joe/YANP/wiki/YANP-Actions-Main-Index-fast-action);<br>
+* [Open last visited index file](https://github.com/boson-joe/YANP/wiki/YANP-Actions-Last-Index-fast-action);<br>
+* [Open last created note](https://github.com/boson-joe/YANP/wiki/YANP-Actions-Open-New-note).<br>
+
+4) General:
+* [Update YANP structure](https://github.com/boson-joe/YANP/wiki/YANP-Actions-update-notes-structure).<br>
 
 
 -----

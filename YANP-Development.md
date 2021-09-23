@@ -9,6 +9,6 @@ Plugin's documentation is not currently available publicly, but we would love to
 
 -----
 
-[Go up](https://github.com/boson-joe/markdowneyJR/wiki/MarkdowneyJr-development#markdowneyjr-development)
+[Go up](https://github.com/boson-joe/YANP/wiki/YANP-Development#yanp-development)
 
  

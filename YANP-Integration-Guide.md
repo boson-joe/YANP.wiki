@@ -4,7 +4,7 @@ YANP Integration Guide
 [Go to main page](https://github.com/boson-joe/YANP/wiki)<br>
 [Go to Development](https://github.com/boson-joe/YANP/wiki/YANP-Development#yanp-development).
 
-This is a user guide to the [**YANP**](https://github.com/boson-joe/YANP) Vim plugin.
+This is a integration guide to the [**YANP**](https://github.com/boson-joe/YANP) Vim plugin.
 
 -----
 

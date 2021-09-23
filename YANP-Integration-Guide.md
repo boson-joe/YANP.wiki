@@ -136,7 +136,7 @@ Each situation from [this list]() but [this situation](https://github.com/boson-
 How to send a message exactly
 -----------------------------
 
-"So, once again, what how to do it?". Good question. Here is a snippet of a code that can be used as an example.
+"So, once again, what how to do it exaclty?". Good question. Here is a snippet of a code that can be used as an example.
 
     function! IntegrateYANP() dict
         if !exists(g:YANP_plugin_is_loaded) || !g:YANP_plugin_is_loaded
@@ -145,10 +145,14 @@ How to send a message exactly
 
         let l:mediator = g:YANP_syntax_mediator.Instance()
 
-        let l:regular_subject = g:YANP_subject.New(l:mediator.GetCorrectKey('Regular'),   function('GetLinkForSubject'))
-        let l:image_subject   = g:YANP_subject.New(l:mediator.GetCorrectKey('Image'),     function('GetLinkForSubject'))
-        let l:index_subject   = g:YANP_subject.New(l:mediator.GetCorrectKey('Index'),     function('GetLinkForSubject'))
-        let l:select_subject  = g:YANP_subject.New(l:mediator.GetCorrectKey('Selective'), function('GetLinkForSubject'))
+        let l:regular_subject = g:YANP_subject.New(l:mediator.GetCorrectKey('Regular'),
+                    \function('GetLinkForSubject'))
+        let l:image_subject   = g:YANP_subject.New(l:mediator.GetCorrectKey('Image'),
+                    \function('GetLinkForSubject'))
+        let l:index_subject   = g:YANP_subject.New(l:mediator.GetCorrectKey('Index'),
+                    \function('GetLinkForSubject'))
+        let l:select_subject  = g:YANP_subject.New(l:mediator.GetCorrectKey('Selective'),
+                    \function('GetLinkForSubject'))
 
         eval l:mediator.RegisterAsSubject(l:regular_subject)
         eval l:mediator.RegisterAsSubject(l:image_subject)
@@ -187,7 +191,7 @@ How to send a message exactly
         let l:file_name      = SomeFunctionToGetUserSelection(a:type)
         let l:path           = l:DictPathGetter()..'/'..l:file_name
 
-        let l:link = SomeFunctionToInsertLink(l:path)
+        let l:link = SomeFunctionToInsertLink(l:path, l:file_name)
         let g:link_that_was_just_inserted = l:link
         
         let l:mediator = g:YANP_syntax_mediator.Instance()
@@ -195,9 +199,18 @@ How to send a message exactly
     endfunction
 
     function HandleSelectedLink(type)
-
+        let g:YANP_path_selector.New(function('HandleSelectedLink_Callback', [a:type]), 
+            \g:YANP_access_facade.Instance().GetRefToPathSelectorGetter())
+        eval l:action.MakeAction()
     endfunction
 
-    function HandleSelectedLink(type)
+    function HandleSelectedLink_Callback(type)
+        let l:file_name      = SomeFunctionToGetUserSelection(a:type)
+        let l:path           = self.selection
 
+        let l:link = SomeFunctionToInsertLink(l:path, l:file_name)
+        let g:link_that_was_just_inserted = l:link
+        
+        let l:mediator = g:YANP_syntax_mediator.Instance()
+        eval l:mediator.SubjectAction(l:mediator.GetCorrectKey('Selective'))
     endfunction

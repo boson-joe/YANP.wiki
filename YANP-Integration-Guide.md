@@ -138,7 +138,7 @@ How to send a message exactly
 
 "So, once again, what how to do it?". Good question. Here is a snippet of a code that can be used as an example.
 
-    function! s:YIIntegrate() dict
+    function! IntegrateYANP() dict
         if !exists(g:YANP_plugin_is_loaded) || !g:YANP_plugin_is_loaded
             eval SourceYanp()
         endif
@@ -165,13 +165,39 @@ How to send a message exactly
     endfunction
 
     function InitYANPCommands()
+        vnoremap <Plug>YanpRegularFile :<c-u>call HandleRegularLink(visualmode())<cr>
+        nnoremap <Plug>YanpRegularFile :set operatorfunc=HandleRegularLink<cr>g@
+
+        ...
+
+        vnoremap <Plug>YanpSelectedPath :<c-u>call HandleSelectedLink(visualmode())<cr>
+        nnoremap <Plug>YanpSelectedPath :set operatorfunc=HandleSelectedLink<cr>g@
+    endfunction
+
+    function InitYANPVariables()
+        let g:YANP_GetRegularLinkToThis = function("GetRegularLink")
+    endfunction
+
+    function GetRegularLink(file_path)
+        return SomeFunctionThatTransformsPathIntoLink(a:file_path)
+    endfunction
+
+    function HandleRegularLink(type)
+        let l:DictPathGetter = g:YANP_access_facade.Instance().GetRefToDictPathForImg()
+        let l:file_name      = SomeFunctionToGetUserSelection(a:type)
+        let l:path           = l:DictPathGetter()..'/'..l:file_name
+
+        let l:link = SomeFunctionToInsertLink(l:path)
+        let g:link_that_was_just_inserted = l:link
+        
+        let l:mediator = g:YANP_syntax_mediator.Instance()
+        eval l:mediator.SubjectAction(l:mediator.GetCorrectKey('Regular'))
+    endfunction
+
+    function HandleSelectedLink(type)
 
     endfunction
 
-    function InitYANPCommands()
-
-    endfunction
-
-    function GetLinkForSubject()
+    function HandleSelectedLink(type)
 
     endfunction

@@ -218,7 +218,7 @@ How to do it exactly
         eval l:action.MakeAction()
     endfunction
 
-    function HandleSelectedLink_Callback(type)
+    function HandleSelectedLinkCallback(type)
         let l:file_name      = SomeFunctionToGetUserSelection(a:type)
         let l:path           = self.selection
 

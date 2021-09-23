@@ -133,6 +133,15 @@ Each situation from [this list]() but [this situation](https://github.com/boson-
 3) YANP will handles a path selection done by a user and call your callback.
 
 
+Some variables to define for YANP
+---------------------------------
+
+That is required for YANP smooth operation to define the following variables in a syntax plugin:<br>
+
+`g:YANP_GetRegularLinkToThis`<br>
+This should be initialized with a FuncRef to a function that accepts as a single argument an absolute path to a file as a string and then transforms it to the regular link in accordance with syntactic rules of the language the plugin is following. This link (a string) shall be returned.<br>
+
+
 How to send a message exactly
 -----------------------------
 

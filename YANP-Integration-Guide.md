@@ -17,7 +17,10 @@ Table of contents
 Description
 -----------
 
-This page is dedicated for developers of Vim plugins that facilitate syntax formatting who want their plugins to work with YANP. For this purpose YANP provides API that allow access to its features. Below are the steps that should be implemented, with suggestions of usage.
+This page is dedicated for developers of Vim plugins that facilitate syntax formatting who want their plugins to work with YANP. For this purpose YANP provides API that allow access to its features. Below are the steps that should be implemented, with suggestions of usage.<br>
+
+P.S. If you find something of below to be convoluted, refer to the [How to do it exactly]() section of this guide to see a code snippet that can be used as a basic example of how integration could be integrated.
+
 
 Check if YANP is loaded
 -----------------------
@@ -55,6 +58,7 @@ Here is a suggestion of a code that may be used:
         return l:ret
     endfunction
 
+
 Communication protocol
 ----------------------
 1) Syntax plugin does text manipulation as a user requested. <br>
@@ -89,6 +93,7 @@ It has the following interface:<br>
 `GetState(...)` - virtual method that will get something to save from syntax plugin. `Shall be provided to the subject upon its creation`;<br>
 `ChangeObserver(new_key)` - change its' observer. For correct key see [g:YANP_syntax_mediator]().GetCorrectKey()<br>
 
+TODO - two ways of sending message!!!
 
 Path Types
 ----------
@@ -142,10 +147,10 @@ That is required for YANP smooth operation to define the following variables in 
 This should be initialized with a FuncRef to a function that accepts as a single argument an absolute path to a file as a string and then transforms it to the regular link in accordance with syntactic rules of the language the plugin is following. This link (a string) shall be returned.<br>
 
 
-How to send a message exactly
------------------------------
+How to do it exactly
+--------------------
 
-"So, once again, what how to do it exaclty?". Good question. Here is a snippet of a code that can be used as an example.
+"So, once again, how to do it exaclty?". Good question. Here is a snippet of a code that can be used as an example.
 
     function! IntegrateYANP() dict
         if !exists(g:YANP_plugin_is_loaded) || !g:YANP_plugin_is_loaded

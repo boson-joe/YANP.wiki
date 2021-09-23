@@ -8,9 +8,9 @@ This is a guide on installation of [YANP](https://github.com/boson-joe/YANP) Vim
 Table of Contents
 -----------------
 
-* [Requirements]()
-* [Manual]()
-* [Plugin manager]()
+* [Requirements](https://github.com/boson-joe/YANP/wiki/YANP-Installation-Guide#requirements)
+* [Manual](https://github.com/boson-joe/YANP/wiki/YANP-Installation-Guide#manual)
+* [Plugin manager](https://github.com/boson-joe/YANP/wiki/YANP-Installation-Guide#plugin-manager)
 
 Requirements
 -----------
@@ -47,4 +47,4 @@ If you are using **Vundle** plugin manager, refer to their manual [here](https:/
 If you are using **Pathogen** plugin manager, refer to their manual [here](https://github.com/tpope/vim-pathogen#installation).
 
 -----
-[Go up]()
+[Go up](https://github.com/boson-joe/YANP/wiki/YANP-Installation-Guide#yanp-installation-guide)

@@ -14,6 +14,9 @@ Table of contents
 + [Communication protocol](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#communication-protocol)
 + [Messages to YANP](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#messages-to-yanp)
 + [Path Types](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#path-types)
++ [User Interface implementation](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#user-interface-implementation)
++ [Some variables to define for YANP](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#some-variables-to-define-for-yanp)
++ [How to do it exactly](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#how-to-do-it-exactly)
 
 -----
 

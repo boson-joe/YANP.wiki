@@ -10,7 +10,9 @@
     Opens a last visited index file (if any) in a new window.<br>
 
 +   **Customization**: <br>
-    [How to open a file](), [index file name](), [index file extension]().<br>
+    [How to open a file](https://github.com/boson-joe/YANP/wiki/YANP-Customization-path-absolute-or-not), 
+    [index file name](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Index-file-name), 
+    [index file extension](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Index-file-extension).<br>
 
 +   **What to remap**: <br>
     `<Plug>YanpLastIndex`<br>

@@ -10,7 +10,11 @@
     Creates YANP root directory in a home folder, main index file and fast notes directory in this root directory. Doesn't do one or more of these if respected files or directories already exist.<br>
 
 +   **Customization**: <br>
-    [Root folder path](), [index file name](), [index file extension](), [Fast notes directory name](), [Fast notes directory path](), [Fast notes name format]().<br>
+    [Root folder path](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Root-directory), 
+    [index file name](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Index-file-name), 
+    [index file extension](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Index-file-extension), 
+    [Fast notes directory name](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Fast-notes-directory-name), 
+    [Fast notes name format](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Fast-notes-name-format).<br>
 
 +   **What to remap**: <br>
     `<Plug>YanpUpdate`<br>

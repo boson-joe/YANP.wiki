@@ -11,7 +11,9 @@
     if the file is not present in the fast notes dictionary, it is created with a current date as a name.<br>
 
 +   **Customization**: <br>
-    [How to open a fast note](), [Fast notes directory name](), [Fast notes directory path](), [Fast notes name format]().<br>
+    [How to open a fast note](https://github.com/boson-joe/YANP/wiki/YANP-Customization-How-to-open-a-fast-note), 
+    [Fast notes directory name](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Fast-notes-directory-name), 
+    [Fast notes name format](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Fast-notes-name-format).<br>
 
 +   **What to remap**: <br>
     `<Plug>YanpFastNote`<br>

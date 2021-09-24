@@ -35,7 +35,7 @@ YANP can be customized by the end user in a various manner. Below is the list of
 * Files and directories paths determination:<br>
 [How path in links will look like](https://github.com/boson-joe/YANP/wiki/YANP-Customization-path-absolute-or-not);<br>
 [Directory path for a regular file](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Directory-path-for-a-regular-file);<br>
-[Directory path for an image](https://github.com/boson-joe/YANP/wiki/Directory-path-for-an-image);<br>
+[Directory path for an image](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Directory-path-for-an-image);<br>
 [Directory path for an index file](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Directory-path-for-an-index-file).<br>
 
 * Opening and editing different files:<br>

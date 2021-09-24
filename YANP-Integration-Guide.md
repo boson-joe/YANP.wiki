@@ -88,16 +88,16 @@ The class is responsible for maintenance of communication between a syntax plugi
 It has the following interface:<br>
 `Instance()` - get a single instance of the class;<br>
 `GetCorrectKey(path type)` - get a correct key to distinguish different YANP actions. Path type is a string, that is one of the [path types]();<br>
-`RegisterAsSubject(subject)`- register instance of [g:YANP_subject](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide/_edit#gyanp_subject) class;<br>
-`UnregisterSubject(subject)`- unregister instance of [g:YANP_subject](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide/_edit#gyanp_subject) class;<br>
-`SubjectAction(key)` - make a particular subject associated with the key do its action. For correct keys see [g:YANP_syntax_mediator]().GetCorrectKey();<br>
+`RegisterAsSubject(subject)`- register instance of [g:YANP_subject](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#gyanp_subject) class;<br>
+`UnregisterSubject(subject)`- unregister instance of [g:YANP_subject](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#gyanp_subject) class;<br>
+`SubjectAction(key)` - make a particular subject associated with the key do its action. For correct keys see [g:YANP_syntax_mediator](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#gyanp_syntax_mediator).GetCorrectKey();<br>
 
 
 ##### g:YANP_subject<br>
 The class is responsible for sending messages from syntax plugin to YANP. An instance of the class should be obtained via `New()` method.
 
 It has the following interface:<br>
-`New(registry_key, GetStateFuncRef)` - get a unique instance of the class. For correct key see [g:YANP_syntax_mediator](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#gyanp_syntax_mediator).GetCorrectKey(), for correct FuncRef see [g:YANP_subject]().GetState();<br>
+`New(registry_key, GetStateFuncRef)` - get a unique instance of the class. For correct key see [g:YANP_syntax_mediator](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#gyanp_syntax_mediator).GetCorrectKey(), for correct FuncRef see [g:YANP_subject](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#gyanp_subject).GetState();<br>
 `GetState()` - virtual method that returns a link after. `Shall be provided to the subject upon its creation`;<br>
 `ChangeObserver(new_key)` - change its' observer. For correct key see [g:YANP_syntax_mediator](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#gyanp_syntax_mediator).GetCorrectKey()<br>
 

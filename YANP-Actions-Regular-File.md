@@ -13,7 +13,9 @@
     A link to the newly created file is inserted into the text.<br>
 
 +   **Customization**: <br>
-    [Path of file's directory](), [file`s contents](), [full or short home directory]().<br>
+    [Path of file's directory](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Directory-path-for-a-regular-file), 
+    [file`s contents](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Default-contents-for-different-files), 
+    [full or short home directory](https://github.com/boson-joe/YANP/wiki/YANP-Customization-path-absolute-or-not).<br>
 
 +   **What to remap**: <br>
     `<Plug>YanpRegularFile`<br>

@@ -119,7 +119,7 @@ YANP distinguishes between several situations when a link is needed to be genera
 User Interface implementation
 -----------------------------
 
-YANP maintains a certain structure for a user interface, and a part if this interface should be implemented by a syntax plugin. Each situation from [this list]() has a mapping that should be used by a syntax plugin.<br>
+YANP maintains a certain structure for a user interface, and a part if this interface should be implemented by a syntax plugin. Each situation from [this list](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#path-types) has a mapping that should be used by a syntax plugin.<br>
 In addition, before determining an exact link for a particular file, a syntax plugin shall ask YANP to give it a path of a directory where this file shall be put.<br>
 
 `g:YANP_access_facade` class shall be use to get an access to functions that determine above mentioned paths.
@@ -131,31 +131,33 @@ It has the following interface:<br>
 `GetRefToPathForIndexFile()` - get a FuncRef to a function that does [this](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Directory-path-for-an-index-file);<br>
 `GetRefToPathSelectorGetter()` - get an instance of a class responsible for [this feature](https://github.com/boson-joe/YANP/wiki/YANP-Actions-Selected-File).<br> 
 
-Each situation from [this list]() but [this situation](https://github.com/boson-joe/YANP/wiki/YANP-Actions-Selected-File) can be implemented in the same way:<br>
+Each situation from [this list](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#path-types) but [this situation](https://github.com/boson-joe/YANP/wiki/YANP-Actions-Selected-File) can be implemented in the same way:<br>
 1) Get a FuncRef as described above;<br>
-2) Determine what text a user selected and use it as a file or dictionary name;<br>
-3) Create to such a file and insert it into a text;<br>
-4) When ready [send a message] to YANP.<br>
+2) Determine what text a user selected and use it as a file or directory name;<br>
+3) Create a link to such a file and insert it into a text;<br>
+4) When ready [send a message](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#messages-to-yanp) to YANP.<br>
 
 [This situation](https://github.com/boson-joe/YANP/wiki/YANP-Actions-Selected-File) is different a bit, because a path to the file is selected by a user via a menu or some similar way. Thus the actions of a syntax plugin shall be delayed until a user have selected a file. YANP uses a callbacks to handle this situation. It could be implemented in a following way:<br>
 1) Write a callback function, that:
     * is a `dict` function;
-    * gets and access to a path with `self.selection`,
+    * gets and access to a path via `self.selection` variable,
     * does other stuff described by the regular procedure described above.
 2) Give this callback to YANP.<br>
-    It can be done with the following code (yes, we kinda ask you to believe us without much of an explanation done from our side, it won't give you much of an information anyways):<br>
+    It can be done with the following code (yes, we kinda ask you to believe us without much of an explanation done from our side, it won't give you much of a useful information anyways):<br>
+
     `let g:YANP_path_selector.New(function('CALLBACK_FUNCTION'), g:YANP_access_facade.Instance().GetRefToPathSelectorGetter())`<br>
     `eval l:action.MakeAction()`
-3) YANP will handles a path selection done by a user and call your callback.
+
+3) YANP will handle a path selection done by a user and call your callback.
 
 
 Some variables to define for YANP
 ---------------------------------
 
-That is required for YANP smooth operation to define the following variables in a syntax plugin:<br>
+That is required for YANP's smooth operation to define the following variables in a syntax plugin:<br>
 
 `g:YANP_GetRegularLinkToThis`<br>
-This should be initialized with a FuncRef to a function that accepts as a single argument an absolute path to a file as a string and then transforms it to the regular link in accordance with syntactic rules of the language the plugin is following. This link (a string) shall be returned.<br>
+This should be initialized with a FuncRef to a function that accepts as a single argument - an absolute path to a file as a string and then transforms it to the regular link in accordance with syntactic rules of the language the plugin is following. This link (a string) shall be returned.<br>
 
 
 How to do it exactly
@@ -239,3 +241,10 @@ How to do it exactly
         let l:mediator = g:YANP_syntax_mediator.Instance()
         eval l:mediator.SubjectAction(l:mediator.GetCorrectKey('Selective'))
     endfunction
+
+----
+
+You can [write the devs](https://github.com/boson-joe/YANP/wiki/YANP-Contacts) in case you have any further questions.
+
+-----
+[Go up](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#yanp-integration-guide)

@@ -12,7 +12,8 @@
     No image file is created.<br>
 
 +   **Customization**: <br>
-    [Path of sub-directory for images](), [full or short home directory]().<br>
+    [Path of sub-directory for images](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Directory-path-for-an-image), 
+    [full or short home directory](https://github.com/boson-joe/YANP/wiki/YANP-Customization-path-absolute-or-not).<br>
 
 +   **What to remap**: <br>
     `<Plug>YanpImage`<br>

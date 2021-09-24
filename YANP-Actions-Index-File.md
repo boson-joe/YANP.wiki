@@ -13,7 +13,11 @@
     A link to the newly created file is inserted into the text.<br>
 
 +   **Customization**: <br>
-    [Path of sub-directory's directory](), [file`s contents](), [index file name](), [index file extension](), [full or short home directory]().<br>
+    [Path of sub-directory's directory](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Directory-path-for-an-index-file), 
+    [file`s contents](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Default-contents-for-different-files), 
+    [index file name](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Index-file-root-name), 
+    [index file extension](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Index-file-extension), 
+    [full or short home directory](https://github.com/boson-joe/YANP/wiki/YANP-Customization-path-absolute-or-not).<br>
 
 +   **What to remap**: <br>
     `<Plug>YanpIndexFile`<br>

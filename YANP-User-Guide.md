@@ -17,7 +17,7 @@ Table of contents
 At the very beginning
 ---------------------
 
-There are a few things that you need to do after plugin is [installed]() and before you start using it:
+There are a few things that you need to do after plugin is [installed](https://github.com/boson-joe/YANP/wiki/YANP-Installation-Guide) and before you start using it:
 * install a plugin responsible for syntax formatting and allow YANP integration if such a plugin requires that ([here is](https://github.com/boson-joe/YANP/wiki/YANP-List-of-known-syntax-formatting-plugins) a list of plugins that are known to work with YANP);
 * (optional) [customize](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Guide) YANP to your liking;
 * [update](https://github.com/boson-joe/YANP/wiki/YANP-Actions-update-notes-structure) YANP.

@@ -9,8 +9,11 @@ This is a integration guide to the [**YANP**](https://github.com/boson-joe/YANP)
 -----
 
 Table of contents
-+ [Description]()
-+ [Actions]()
++ [Description](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#description)
++ [Check if YANP is loaded](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#check-if-yanp-is-loaded)
++ [Communication protocol](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#communication-protocol)
++ [Messages to YANP](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#messages-to-yanp)
++ [Path Types](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#path-types)
 
 -----
 
@@ -61,6 +64,7 @@ Here is a suggestion of a code that may be used:
 
 Communication protocol
 ----------------------
+
 1) Syntax plugin does text manipulation as a user requested. <br>
 It is done first as the end of such manipulation and, thus, the moment when a link to a desired file (and its' path) is determined can be delayed relative to the moment when the user requested the operation. YANP can proceed with its's actions only when the path is known. <br>
 This also means that, to distinguish between operation done for itself and for YANP, the syntax plugin should implement a part of YANP's user interface as described below.  
@@ -94,6 +98,7 @@ It has the following interface:<br>
 `ChangeObserver(new_key)` - change its' observer. For correct key see [g:YANP_syntax_mediator]().GetCorrectKey()<br>
 
 TODO - two ways of sending message!!!
+
 
 Path Types
 ----------

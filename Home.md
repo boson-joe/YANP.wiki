@@ -43,7 +43,7 @@ You can visit [this page](https://github.com/boson-joe/YANP/wiki/YANP-Integratio
 License
 -------
 
-The license this software is distributed on could be found [here]().
+The license this software is distributed on could be found [here](https://github.com/boson-joe/YANP/blob/master/license.txt).
 
 Development
 -----------

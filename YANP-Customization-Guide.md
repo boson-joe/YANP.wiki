@@ -43,7 +43,9 @@ YANP can be customized by the end user in a various manner. Below is the list of
 [Way to edit other files](https://github.com/boson-joe/YANP/wiki/YANP-Customization-How-to-open-a-other-files);<br>
 [Default contents for different files](https://github.com/boson-joe/YANP/wiki/Editing-YANP-Customization-Default-contents-for-different-files).<br>
 
+-----
 
+[Go up](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Guide)
 
 
 

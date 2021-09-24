@@ -15,7 +15,7 @@
 +   **Customization**: <br>
     [Path of sub-directory's directory](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Directory-path-for-an-index-file), 
     [file`s contents](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Default-contents-for-different-files), 
-    [index file name](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Index-file-root-name), 
+    [index file name](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Index-file-name), 
     [index file extension](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Index-file-extension), 
     [full or short home directory](https://github.com/boson-joe/YANP/wiki/YANP-Customization-path-absolute-or-not).<br>
 

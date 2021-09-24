@@ -87,7 +87,7 @@ The class is responsible for maintenance of communication between a syntax plugi
 
 It has the following interface:<br>
 `Instance()` - get a single instance of the class;<br>
-`GetCorrectKey(path type)` - get a correct key to distinguish different YANP actions. Path type is a string, that is one of the [path types]();<br>
+`GetCorrectKey(path type)` - get a correct key to distinguish different YANP actions. Path type is a string, that is one of the [path types](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#path-types);<br>
 `RegisterAsSubject(subject)`- register instance of [g:YANP_subject](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#gyanp_subject) class;<br>
 `UnregisterSubject(subject)`- unregister instance of [g:YANP_subject](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#gyanp_subject) class;<br>
 `SubjectAction(key)` - make a particular subject associated with the key do its action. For correct keys see [g:YANP_syntax_mediator](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#gyanp_syntax_mediator).GetCorrectKey();<br>
@@ -103,7 +103,7 @@ It has the following interface:<br>
 
 Syntax plugin should first get an instance of `g:YANP_syntax_mediator`, then create instances `g:YANP_subject` for each of [path types](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#path-types). After a syntax plugin finished processing a user's inquiry it should save inserted link in a way that [g:YANP_subject](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide/_edit#gyanp_subject).GetState() can get access to it. After that, [g:YANP_syntax_mediator](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#gyanp_syntax_mediator).SubjectAction() shall be called with a [path type](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#path-types) of the action that have been done.<br>
 
-A slight variation can be made in a above mentioned procedure. Instead of creating several instances of `g:YANP_subject` for each of [path types](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#path-types), it is possible to have only one instance of  `g:YANP_subject` and change a YANP action it is responsible for via [g:YANP_syntax_mediator](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#gyanp_syntax_mediator).ChangeObserver(). It is rather a workaround just in case distinguishing between different subjects is not possible. 
+A slight variation can be made in a above mentioned procedure. Instead of creating several instances of `g:YANP_subject` for each of [path types](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#path-types), it is possible to have only one instance of  `g:YANP_subject` and change a YANP action it is responsible for via [g:YANP_subject](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#gyanp_subject).ChangeObserver(). It is rather a workaround just in case distinguishing between different subjects is not possible. 
 
 
 Path Types

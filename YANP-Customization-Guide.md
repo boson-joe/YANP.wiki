@@ -27,7 +27,7 @@ YANP can be customized by the end user in a various manner. Below is the list of
 
 * Files and directories names:<br>
 [Index file extension](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Index-file-extension);<br>
-[Index file root name](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Index-file-root-name);<br>
+[Index file name](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Index-file-name);<br>
 [Root directory](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Root-directory);<br>
 [Fast notes directory name](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Fast-notes-directory-name);<br>
 [Fast notes name format](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Fast-notes-name-format).<br>

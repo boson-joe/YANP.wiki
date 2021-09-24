@@ -12,7 +12,7 @@
     No file is created.<br>
 
 +   **Customization**: <br>
-    [Full or short home directory]().<br>
+    [Full or short home directory](https://github.com/boson-joe/YANP/wiki/YANP-Customization-path-absolute-or-not).<br>
 
 +   **What to remap**: <br>
     `<Plug>YanpSelectedPath`<br>

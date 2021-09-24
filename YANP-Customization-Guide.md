@@ -9,15 +9,15 @@ This is a customization guide to the [**YANP**](https://github.com/boson-joe/YAN
 -----
 
 Table of contents
-+ [Customizing syntax formatting plugin]()
-+ [Customizing YANP behavior]()
++ [Customizing syntax formatting plugin](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Guide#customizing-syntax-formatting-plugin)
++ [Customizing YANP behavior](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Guide#customizing-yanp-behavior)
 
 -----
 
 Customizing syntax formatting plugin
 ------------------------------------
 
-YANP does everything for note taking but inserting links to created or selected files - it transfers this responsibility to other plugins. It is done to allow users to write their notes in a way they prefer, say using Markdown, HTML or any other syntax. Not every plugin could be used though - YANP provides API for other plugins so they can interact with it, so only plugins that implement this interaction can be used in tandem with YANP. The list of the plugins known to work with YANP can be found [here]().
+YANP does everything for note taking but creation and inserting links is responsibility of syntax formatting plugins. The reason behind that is to allow users to write their notes in a way they prefer, say using Markdown, HTML or any other syntax. Not every plugin could be used though - YANP provides API for other plugins so they can interact with it, so only plugins that implement this interaction can be used in tandem with YANP. The list of the plugins known to work with YANP can be found [here](https://github.com/boson-joe/YANP/wiki/YANP-List-of-known-syntax-formatting-plugins).
 
 
 Customizing YANP behavior

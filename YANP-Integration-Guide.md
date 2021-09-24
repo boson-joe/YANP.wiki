@@ -23,16 +23,16 @@ Table of contents
 Description
 -----------
 
-This page is dedicated for developers of Vim plugins that facilitate syntax formatting who want their plugins to work with YANP. For this purpose YANP provides API that allow access to its features. Below are the steps that should be implemented, with suggestions of usage.<br>
+This page is dedicated for developers of Vim plugins that facilitate syntax formatting, who want their plugins to work with YANP. For this purpose YANP provides API that allow access to its features. Below are the steps that should be implemented, with suggestions of usage.<br>
 
-P.S. If you find something of below to be convoluted, refer to the [How to do it exactly]() section of this guide to see a code snippet that can be used as a basic example of how integration could be integrated.
+P.S. If you find something of below to be convoluted, refer to the [How to do it exactly](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#how-to-do-it-exactly) section of this guide to find a code snippet that can be used as a basic example of how integration could be made.
 
 
 Check if YANP is loaded
 -----------------------
 
 Before starting integration, your plugin shall check if YANP is sourced and, if not, source it. <br>
-To check if YANP is loaded the following variable can be checked:<br>
+To check if YANP is loaded the following variable can be used:<br>
 `g:YANP_plugin_is_loaded`<br>
 
 Here is a suggestion of a code that may be used:
@@ -69,26 +69,27 @@ Communication protocol
 ----------------------
 
 1) Syntax plugin does text manipulation as a user requested. <br>
-It is done first as the end of such manipulation and, thus, the moment when a link to a desired file (and its' path) is determined can be delayed relative to the moment when the user requested the operation. YANP can proceed with its's actions only when the path is known. <br>
+It is done first as the end of such manipulation and, thus, the moment when a link to a desired file (and its' path) is determined can be delayed relative to the moment when the user requested the operation. YANP can proceed with its' actions only when the path is known. <br>
 This also means that, to distinguish between operation done for itself and for YANP, the syntax plugin should implement a part of YANP's user interface as described below.  
-2) When a syntax plugin finished its formatting as user required, it should send a message to YANP communicating the link that was inserted.
-3) Syntax plugin should also define some functions for YANP so YANP can ask the plugin to transform a ready made path into a link.
+2) When a syntax plugin finished its formatting as user required, it should [send a message](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#messages-to-yanp) to YANP communicating the link that was inserted.<br>
+
+Syntax plugin should also [define a couple of functions](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#some-variables-to-define-for-yanp) for YANP so YANP can ask the plugin to transform a ready made path into a link.
 
 
 Messages to YANP
 ----------------
 
-YANP can communicate with syntax plugins via 'mediator' OOP pattern. There are several classes that are available for use:<br>
+YANP can communicate with syntax plugins via `mediator` OOP pattern. There are several classes that are available for this purpose:<br>
 
 ##### g:YANP_syntax_mediator<br>
 
-The class responsible for maintenance of communication protocols. An instance of the class should be obtained via `Instance()` method.<br>
+The class is responsible for maintenance of communication between a syntax plugin and YANP. An instance of the class should be obtained via `Instance()` method.<br>
 
 It has the following interface:<br>
 `Instance()` - get a single instance of the class;<br>
 `GetCorrectKey(path type)` - get a correct key to distinguish different YANP actions. Path type is a string, that is one of the [path types]();<br>
-`RegisterAsSubject(subject)`- register instance of [g:YANP_subject]() class;<br>
-`UnregisterSubject(subject)`- unregister instance of [g:YANP_subject]() class;<br>
+`RegisterAsSubject(subject)`- register instance of [g:YANP_subject](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide/_edit#gyanp_subject) class;<br>
+`UnregisterSubject(subject)`- unregister instance of [g:YANP_subject](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide/_edit#gyanp_subject) class;<br>
 `SubjectAction(key)` - make a particular subject associated with the key do its action. For correct keys see [g:YANP_syntax_mediator]().GetCorrectKey();<br>
 
 
@@ -96,11 +97,13 @@ It has the following interface:<br>
 The class is responsible for sending messages from syntax plugin to YANP. An instance of the class should be obtained via `New()` method.
 
 It has the following interface:<br>
-`New(registry_key, GetStateFuncRef)` - get a unique instance of the class. For correct key see [g:YANP_syntax_mediator]().GetCorrectKey(), for correct FuncRef see [g:YANP_subject]().GetState();<br>
-`GetState(...)` - virtual method that will get something to save from syntax plugin. `Shall be provided to the subject upon its creation`;<br>
-`ChangeObserver(new_key)` - change its' observer. For correct key see [g:YANP_syntax_mediator]().GetCorrectKey()<br>
+`New(registry_key, GetStateFuncRef)` - get a unique instance of the class. For correct key see [g:YANP_syntax_mediator](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#gyanp_syntax_mediator).GetCorrectKey(), for correct FuncRef see [g:YANP_subject]().GetState();<br>
+`GetState()` - virtual method that returns a link after. `Shall be provided to the subject upon its creation`;<br>
+`ChangeObserver(new_key)` - change its' observer. For correct key see [g:YANP_syntax_mediator](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#gyanp_syntax_mediator).GetCorrectKey()<br>
 
-TODO - two ways of sending message!!!
+Syntax plugin should first get an instance of `g:YANP_syntax_mediator`, then create instances `g:YANP_subject` for each of [path types](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#path-types). After a syntax plugin finished processing a user's inquiry it should save inserted link in a way that [g:YANP_subject](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide/_edit#gyanp_subject).GetState() can get access to it. After that, [g:YANP_syntax_mediator](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#gyanp_syntax_mediator).SubjectAction() shall be called with a path type](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#path-types) of the action that have been done.<br>
+
+A slight variation can be made in a above mentioned procedure. Instead of creating several instances of `g:YANP_subject` for each of [path types](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#path-types), it is possible to have only one instance of  `g:YANP_subject` and change a YANP action it is responsible for via [g:YANP_syntax_mediator](https://github.com/boson-joe/YANP/wiki/YANP-Integration-Guide#gyanp_syntax_mediator).ChangeObserver(). It is rather a workaround just in case distinguishing between different subjects is not possible. 
 
 
 Path Types

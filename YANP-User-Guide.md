@@ -9,16 +9,16 @@ This is a user guide to the [**YANP**](https://github.com/boson-joe/YANP) Vim pl
 -----
 
 Table of contents
-+ [At the very beginning]()
-+ [Actions]()
++ [At the very beginning](https://github.com/boson-joe/YANP/wiki/YANP-User-Guide#at-the-very-beginning)
++ [Actions](https://github.com/boson-joe/YANP/wiki/YANP-User-Guide#actions)
 
 -----
 
 At the very beginning
 ---------------------
 
-There are a few things that you need to do to after you [installed]() the plugin and before you started using it:
-* install a plugin responsible for syntax formatting and allow YANP integration if such a plugin requires that ([here is]() a list of plugins that are known to work with YANP);
+There are a few things that you need to do after plugin is [installed]() and before you start using it:
+* install a plugin responsible for syntax formatting and allow YANP integration if such a plugin requires that ([here is](https://github.com/boson-joe/YANP/wiki/YANP-List-of-known-syntax-formatting-plugins) a list of plugins that are known to work with YANP);
 * (optional) [customize](https://github.com/boson-joe/YANP/wiki/YANP-Customization-Guide) YANP to your liking;
 * [update](https://github.com/boson-joe/YANP/wiki/YANP-Actions-update-notes-structure) YANP.
 
@@ -28,7 +28,7 @@ Perfect!
 Actions
 -------
 
-There is a number of things YANP provides functionality for. For ease of reading they are divided into the following categories, all of the encompass information about default behavior, stuff to customize in each action, remaps and usage examples:
+There is a number of things YANP provides functionality for. For ease of reading they are divided into the following categories, all of them encompass information about default behavior, stuff to customize in each action, remaps and usage examples:
 
 1) Links insertion and files creation:
 * [Regular files](https://github.com/boson-joe/YANP/wiki/YANP-Actions-Regular-File);<br>
@@ -50,4 +50,4 @@ There is a number of things YANP provides functionality for. For ease of reading
 
 -----
 
-[Go up]()
+[Go up](https://github.com/boson-joe/YANP/wiki/YANP-User-Guide#yanp-user-guide)

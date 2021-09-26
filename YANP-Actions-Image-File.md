@@ -23,7 +23,7 @@
     `:vmap <leader>yi <Plug>YanpImage`
 
 +    **Usage Example**: <br>
-     ![index file gif]()
+     ![image_file](https://user-images.githubusercontent.com/85287376/134813761-8ceeec8d-aa33-4ddb-a24c-068ca5a1a61f.gif "example of an image usage")
 
 -----
 [Back to User Guide](https://github.com/boson-joe/YANP/wiki/YANP-User-Guide#actions)

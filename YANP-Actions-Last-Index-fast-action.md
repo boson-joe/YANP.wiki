@@ -22,7 +22,8 @@
     `:vmap <leader>yl <Plug>YanpLastIndex`
 
 +    **Usage Example**: <br>
-     ![Last index gif]()
+     ![open_last_index](https://user-images.githubusercontent.com/85287376/134813759-5eed79dd-3d2c-4e91-8739-489943862bb9.gif "example of last index fast access")
+
 
 -----
 [Back to User Guide](https://github.com/boson-joe/YANP/wiki/YANP-User-Guide#actions)

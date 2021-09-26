@@ -22,7 +22,7 @@
     `:vmap <leader>yn <Plug>YanpNewFile`
 
 +    **Usage Example**: <br>
-     ![Last new file gif]()
+     ![open_new_file](https://user-images.githubusercontent.com/85287376/134813757-9b78cc83-9c1e-4c26-9bab-2c345c748b3e.gif "example of a new file fast access")
 
 -----
 [Back to User Guide](https://github.com/boson-joe/YANP/wiki/YANP-User-Guide#actions)

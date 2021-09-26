@@ -37,29 +37,24 @@ To check if YANP is loaded the following variable can be used:<br>
 
 Here is a suggestion of a code that may be used:
 
-    if !exists(g:YANP_plugin_is_loaded) || !g:YANP_plugin_is_loaded
+    if !exists("g:YANP_plugin_is_loaded") || !g:YANP_plugin_is_loaded
        eval SourceYanp()
     endif
 
-    function! SourceYanp()
-        let l:scriptnames_output = ''
-        redir => l:scriptnames_output
-        silent scriptnames
-        redir END
-
+    function! SourceYANP()
+        let l:runtimepaths = split(&runtimepath, ",") 
         let l:ret = 0
-        for l:line in split(l:scriptnames_output, "\n")
-            if l:line =~ '\S'
-               let l:name = substitute(l:line, '.\+:\s*', '', '')
-               if -1 != match(l:name, "yanp.vim")
-                   execute "source "..l:name
-                   let l:ret = 1
-                   break
-               endif
+
+        for p in l:runtimepaths
+            let l:yanp = p..'/plugin/yanp.vim'
+            if !empty(glob(l:yanp))
+                eval execute("source " .. l:yanp)
+                let l:ret = 1
             endif
         endfor
-        unlet l:scriptnames_output
-        unlet l:name 
+
+        unlet l:runtimepaths
+        unlet l:yanp
 
         return l:ret
     endfunction

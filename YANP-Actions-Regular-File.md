@@ -25,7 +25,7 @@
     `:vmap <leader>yr <Plug>YanpRegularFile`
 
 +    **Usage Example**: <br>
-     ![regular file gif]()
+     ![regular_file](https://user-images.githubusercontent.com/85287376/134813755-efdca230-5aa0-4086-99ea-5e10e3253c88.gif "example of regular notes usage")
 
 -----
 [Back to User Guide](https://github.com/boson-joe/YANP/wiki/YANP-User-Guide#actions)

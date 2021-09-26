@@ -27,7 +27,7 @@
     `:vmap <leader>yd <Plug>YanpIndexFile`
 
 +    **Usage Example**: <br>
-     ![index file gif]()
+     ![index_file](https://user-images.githubusercontent.com/85287376/134813760-444fe53f-4131-4240-baae-4ba7c0990618.gif "example of an index file usage")
 
 -----
 [Back to User Guide](https://github.com/boson-joe/YANP/wiki/YANP-User-Guide#actions)

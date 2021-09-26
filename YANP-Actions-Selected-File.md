@@ -25,7 +25,7 @@
     This feature will fail with an error if your Vim doesn't support popup menus. You can check it by typing `echo has('popupwin')` in command line - it will display `1` if popups are supported.
 
 +    **Usage Example**: <br>
-     ![Selected file gif]()
+     ![selected_file](https://user-images.githubusercontent.com/85287376/134813754-a4ca4b72-bb23-40ae-a78b-fe369a6d9911.gif "example of a selected file usage")
 
 -----
 [Back to User Guide](https://github.com/boson-joe/YANP/wiki/YANP-User-Guide#actions)

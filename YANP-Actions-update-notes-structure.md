@@ -24,7 +24,7 @@
     `:vmap <leader>yu <Plug>YanpUpdate`
 
 +    **Usage Example**: <br>
-     ![YANP update gif]()
+     ![update](https://user-images.githubusercontent.com/85287376/134813740-32306f7e-aa78-469f-aa3b-565e93711f1b.gif "example of YANP update")
 
 -----
 [Back to User Guide](https://github.com/boson-joe/YANP/wiki/YANP-User-Guide#actions)

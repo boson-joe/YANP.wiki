@@ -23,7 +23,7 @@
     `:vmap <leader>ym <Plug>YanpMainIndex`
 
 +    **Usage Example**: <br>
-     ![Main index gif]()
+     ![open_main_index](https://user-images.githubusercontent.com/85287376/134813758-d497d629-6f71-4439-9daa-5c490de7ba1c.gif "example of main index fast access")
 
 -----
 [Back to User Guide](https://github.com/boson-joe/YANP/wiki/YANP-User-Guide#actions)

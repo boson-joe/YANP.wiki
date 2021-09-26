@@ -26,7 +26,7 @@
     This feature will fail with an error if your Vim doesn't support quickfix. You can check it by typing `echo has('quickfix')` in command line - it will display `1` if quickfix is supported. See [how to customize]() this behavior.
 
 +    **Usage Example**: <br>
-     ![Fast note gif]()
+     ![fast_note](https://user-images.githubusercontent.com/85287376/134813819-cd84714a-d198-4d27-8c5c-496f76b84d2b.gif "example of a fast note usage")
 
 -----
 [Back to User Guide](https://github.com/boson-joe/YANP/wiki/YANP-User-Guide#actions)
